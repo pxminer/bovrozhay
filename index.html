@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Насіння квітів та овочів — купити в Україні | bovrozhay</title>
+  <meta name="description" content="Добірне насіння квітів, овочів та зелені з високою схожістю. Доставка по всій Україні. Інтернет-магазин bovrozhay." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Liquid Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Floating Liquid Glass Header -->
+  <header class="header">
+    <nav class="nav liquid-glass">
+      <a href="#" class="logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">bovrozhay</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#catalog">Каталог</a></li>
+        <li><a href="#benefits">Переваги</a></li>
+        <li><a href="#delivery">Доставка</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="cart-btn liquid-pill" id="openCartBtn" aria-label="Відкрити кошик">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Кошик</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Top Brand Banner (inspired by bovrozhay.com.ua) -->
+    <section class="brand-banner-wrap">
+      <div class="brand-banner liquid-glass reveal">
+        <div class="brand-banner-overlay">
+          <div class="brand-ribbon">БОВРОЖАЙ</div>
+          <p class="brand-tagline">ЯКІСНЕ НАСІННЯ ДЛЯ ЩЕДРОГО ВРОЖАЮ</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Slide Interactive Showcase Carousel -->
+    <section class="showcase-section reveal">
+      <div class="carousel liquid-glass" id="heroCarousel">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-slide active" style="--slide-img: url('https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=1400&q=80')">
+            <div class="slide-scrim"></div>
+            <div class="slide-content">
+              <span class="slide-kicker">Вирощуйте</span>
+              <h2 class="slide-title">томати</h2>
+              <p class="slide-desc">Найкращі сорти насіння для щедрого врожаю</p>
+              <a href="#catalog" class="btn-gold" data-filter="vegetables">Обрати сорти →</a>
+            </div>
+          </div>
+
+          <div class="carousel-slide" style="--slide-img: url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=80')">
+            <div class="slide-scrim"></div>
+            <div class="slide-content">
+              <span class="slide-kicker">Прикрасьте</span>
+              <h2 class="slide-title">свій сад</h2>
+              <p class="slide-desc">Яскраві квіти для краси та затишку</p>
+              <a href="#catalog" class="btn-gold" data-filter="flowers">Обрати сорти →</a>
+            </div>
+          </div>
+
+          <div class="carousel-slide" style="--slide-img: url('https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=1400&q=80')">
+            <div class="slide-scrim"></div>
+            <div class="slide-content">
+              <span class="slide-kicker">Вирощуйте</span>
+              <h2 class="slide-title">кукурудзу</h2>
+              <p class="slide-desc">Солодкі, врожайні та перевірені сорти</p>
+              <a href="#catalog" class="btn-gold" data-filter="vegetables">Обрати сорти →</a>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-arrow prev" id="prevSlide" aria-label="Попередній слайд">‹</button>
+        <button class="carousel-arrow next" id="nextSlide" aria-label="Наступний слайд">›</button>
+
+        <div class="carousel-dots" id="carouselDots">
+          <button class="c-dot active" data-slide="0" aria-label="Слайд 1"></button>
+          <button class="c-dot" data-slide="1" aria-label="Слайд 2"></button>
+          <button class="c-dot" data-slide="2" aria-label="Слайд 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content reveal">
+        <div class="hero-pill liquid-pill">
+          <span class="dot"></span>
+          Сезон 2026 • Добірна селекція України та Європи
+        </div>
+        <h1 class="hero-title">
+          Мистецтво врожаю<br />
+          <em>у кожній насінині</em>
+        </h1>
+        <p class="hero-subtitle">
+          Елітне насіння овочів, авторських квітів та пряних трав для вашого саду й городу.
+          Гарантована схожість від 96% та швидка доставка по всій Україні.
+        </p>
+        <div class="hero-cta">
+          <a href="#catalog" class="btn-primary">Обрати насіння</a>
+          <a href="#benefits" class="btn-glass liquid-pill">Про якість</a>
+        </div>
+
+        <div class="hero-stats liquid-glass">
+          <div class="stat-item">
+            <span class="stat-num">98%</span>
+            <span class="stat-label">Середня схожість</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">450+</span>
+            <span class="stat-label">Унікальних сортів</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">24 год</span>
+            <span class="stat-label">Відправка замовлень</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section" id="catalog">
+      <div class="section-header reveal">
+        <span class="section-tag">Колекція насіння</span>
+        <h2 class="section-title">Добірні сорти для вашого саду</h2>
+      </div>
+
+      <!-- Filter & Search Bar -->
+      <div class="controls-bar liquid-glass reveal">
+        <div class="filter-tabs" role="tablist" aria-label="Категорії насіння">
+          <button class="filter-tab active" data-category="all">Усі</button>
+          <button class="filter-tab" data-category="vegetables">Овочі</button>
+          <button class="filter-tab" data-category="flowers">Квіти</button>
+          <button class="filter-tab" data-category="herbs">Зелень</button>
+        </div>
+
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" placeholder="Пошук сорту..." aria-label="Пошук сорту" />
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Rendered by script.js -->
+      </div>
+    </section>
+
+    <!-- Benefits Bento Section -->
+    <section class="benefits-section" id="benefits">
+      <div class="section-header reveal">
+        <span class="section-tag">Стандарти bovrozhay</span>
+        <h2 class="section-title">Чому обирають нас</h2>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card liquid-glass reveal">
+          <div class="bento-icon">🌱</div>
+          <h3>Лабораторний контроль</h3>
+          <p>Кожна партія проходить перевірку на енергію проростання та чистоту сорту перед фасуванням.</p>
+        </article>
+
+        <article class="bento-card liquid-glass reveal">
+          <div class="bento-icon">✨</div>
+          <h3>Герметичне еко-пакування</h3>
+          <p>Багатошарові крафт-пакети з фольгованим захистом зберігають вологість та життєздатність насіння.</p>
+        </article>
+
+        <article class="bento-card liquid-glass reveal" id="delivery">
+          <div class="bento-icon">📦</div>
+          <h3>Доставка по всій Україні</h3>
+          <p>Відправляємо Новою Поштою та Укрпоштою щодня. Безкоштовна доставка при замовленні від 800 ₴.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner liquid-glass">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark">✦</span>
+          <span class="logo-text">bovrozhay</span>
+        </a>
+        <p>Насіння квітів та овочів — купити в Україні з гарантією якості.</p>
+      </div>
+      <div class="footer-meta">
+        <span>🇺🇦 Працюємо по всій Україні</span>
+        <span>© 2026 bovrozhay. Усі права захищено.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Liquid Glass Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <aside class="cart-drawer liquid-glass" aria-label="Кошик покупок">
+      <div class="cart-header">
+        <h3>Ваш кошик</h3>
+        <button class="close-btn" id="closeCartBtn" aria-label="Закрити кошик">✕</button>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+        <!-- Rendered by script.js -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Разом:</span>
+          <strong id="cartTotal">0 ₴</strong>
+        </div>
+        <button class="btn-primary full-width" id="checkoutBtn">Оформити замовлення</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast liquid-glass" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
