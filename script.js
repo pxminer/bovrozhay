@@ -102,7 +102,9 @@ const closeCartBtn = document.getElementById('closeCartBtn');
 const cartItemsEl = document.getElementById('cartItems');
 const cartTotalEl = document.getElementById('cartTotal');
 const cartCountEl = document.getElementById('cartCount');
-const checkoutBtn = document.getElementById('checkoutBtn');
+const checkoutForm = document.getElementById('checkoutForm');
+const customerNameInput = document.getElementById('customerName');
+const customerPhoneInput = document.getElementById('customerPhone');
 const toastEl = document.getElementById('toast');
 
 function renderProducts() {
@@ -265,15 +267,29 @@ cartOverlay.addEventListener('click', (e) => {
   }
 });
 
-checkoutBtn.addEventListener('click', () => {
+checkoutForm.addEventListener('submit', (e) => {
+  e.preventDefault();
   if (cart.length === 0) {
     showToast('Додайте хоча б один товар у кошик');
     return;
   }
+
+  const phone = customerPhoneInput.value.trim();
+  const digits = phone.replace(/\D/g, '');
+  if (digits.length < 9) {
+    showToast('Введіть коректний номер телефону для зв’язку');
+    customerPhoneInput.focus();
+    return;
+  }
+
+  const name = customerNameInput.value.trim();
+  const greeting = name ? `${name}, дякуємо!` : 'Дякуємо!';
   cart = [];
   updateCartUI();
+  checkoutForm.reset();
   cartOverlay.classList.remove('open');
-  showToast('Дякуємо! Замовлення прийнято в обробку 🌿');
+  cartOverlay.setAttribute('aria-hidden', 'true');
+  showToast(`${greeting} Замовлення прийнято. Зв’яжемося за номером ${phone} 🌿`);
 });
 
 // Scroll Reveal Observer

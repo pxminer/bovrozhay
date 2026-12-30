@@ -236,7 +236,11 @@
           <span>Разом:</span>
           <strong id="cartTotal">0 ₴</strong>
         </div>
-        <button class="btn-primary full-width" id="checkoutBtn">Оформити замовлення</button>
+        <form class="checkout-form" id="checkoutForm">
+          <input type="text" id="customerName" class="glass-input" placeholder="Ваше ім’я" />
+          <input type="tel" id="customerPhone" class="glass-input" placeholder="+380 (__) ___-__-__" required />
+          <button type="submit" class="btn-primary full-width" id="checkoutBtn">Оформити замовлення</button>
+        </form>
       </div>
     </aside>
   </div>
